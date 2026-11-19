@@ -1,5 +1,5 @@
 {
-  "name": "guezwhoz-pi",
+  "name": "@egorlem/pi.suit",
   "version": "0.1.1",
   "description": "A dark theme for Pi with a cool pastel palette and a green axis.",
   "keywords": [
@@ -9,13 +9,13 @@
     "dark-theme",
     "guezwhoz"
   ],
-  "homepage": "https://github.com/egorlem/guezwhoz.pi#readme",
+  "homepage": "https://github.com/egorlem/pi.suit#readme",
   "bugs": {
-    "url": "https://github.com/egorlem/guezwhoz.pi/issues"
+    "url": "https://github.com/egorlem/pi.suit/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/egorlem/guezwhoz.pi.git"
+    "url": "git+https://github.com/egorlem/pi.suit.git"
   },
   "license": "WTFPL",
   "author": "Egor Lem",
@@ -31,7 +31,7 @@
   },
   "pi": {
     "themes": [
-      "./themes/guezwhoz.json"
+      "./themes/gwz.json"
     ]
   }
 }

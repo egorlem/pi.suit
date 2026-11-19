@@ -1,6 +1,6 @@
 {
   "$schema": "https://pi.dev/schemas/theme.schema.json",
-  "name": "guezwhoz",
+  "name": "gwz",
   "appearance": "dark",
   "vars": {
     "sunken": "#24262c",
@@ -72,7 +72,7 @@
     "toolDiffRemoved": "errorPink",
     "toolDiffContext": "B58",
 
-    "bashMode": "errorPink",
+    "bashMode": "successGreen",
 
     "mdHeading": "accentBlue",
     "mdHr": "B21",
