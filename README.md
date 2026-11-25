@@ -90,6 +90,5 @@ The palette targets WCAG 2.1 AA. One deliberate exception is muted text `#808080
 
 ## License
 
-**WTFPL Ver. III.** See [LICENSE](LICENSE) for details.
-
-Maintained by [Egor Lem](https://egorlem.com/).
+---
+Maintained by [Egor Lem](https://egorlem.com/). Licensed under **WTFPL Ver. III** (see [LICENSE](https://egorlem.com/wtfpl.txt) for details).
