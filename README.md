@@ -88,7 +88,5 @@ Pi hot-reloads the active user theme from `~/.pi/agent/themes/<name>.json`. If y
 
 The palette targets WCAG 2.1 AA. One deliberate exception is muted text `#808080` at 4.3:1 against the background instead of 4.5:1: it should recede into the background and not compete with useful information.
 
-## License
-
 ---
 Maintained by [Egor Lem](https://egorlem.com/). Licensed under **WTFPL Ver. III** (see [LICENSE](https://egorlem.com/wtfpl.txt) for details).
