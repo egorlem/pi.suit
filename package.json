@@ -21,6 +21,12 @@
   "author": "Egor Lem",
   "type": "commonjs",
   "main": "index.js",
+  "dependencies": {
+    "@egorlem/zsh-completion": "^1.2.2"
+  },
+  "bundleDependencies": [
+    "@egorlem/zsh-completion"
+  ],
   "files": [
     "themes/",
     "README.md",
@@ -32,6 +38,9 @@
   "pi": {
     "themes": [
       "./themes/gwz.json"
+    ],
+    "skills": [
+      "./node_modules/@egorlem/zsh-completion/SKILL.md"
     ]
   }
 }

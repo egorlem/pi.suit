@@ -57,6 +57,10 @@ The theme is dark-only. If Pi follows your terminal's appearance, select `gwz` a
 
 Pi's [theme schema](https://pi.dev/schemas/theme.schema.json) defines the full list of supported roles.
 
+## Bundled skill
+
+The package also ships the [`zsh-completion`](https://www.npmjs.com/package/@egorlem/zsh-completion) skill. It is declared under `dependencies` and `bundleDependencies`, so npm includes it in the tarball, and `pi.skills` points at `./node_modules/@egorlem/zsh-completion/SKILL.md`. To pick up a newer skill release, bump the dependency version and publish the package again.
+
 ## Customize
 
 The theme is a JSON file with reusable colors in `vars` and role assignments in `colors`:
