@@ -23,7 +23,6 @@
   "license": "WTFPL",
   "author": "Egor Lem",
   "type": "commonjs",
-  "main": "index.js",
   "dependencies": {
     "@egorlem/zsh-completion": "^1.2.2"
   },
@@ -35,9 +34,6 @@
     "README.md",
     "LICENSE"
   ],
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
   "pi": {
     "themes": [
       "./themes/gwz.json"
