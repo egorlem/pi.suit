@@ -9,13 +9,11 @@ Planned as `0.2.0`.
 ### Added
 
 - `zsh-completion` skill, bundled from `@egorlem/zsh-completion` and loaded through `pi.skills`. The dependency is declared in `dependencies` and `bundleDependencies`, so the skill ships inside the published tarball.
-- `README` sections for the bundled skill, the bundled package layout, and the release workflow.
 
 ### Changed
 
 - Package renamed to `@egorlem/pi.suit`; repository, homepage, and bug URLs now point at `egorlem/pi.suit`.
 - Theme renamed from `guezwhoz` to `gwz` (`themes/gwz.json`). Select `gwz` in `/settings` or pass `--use-theme gwz`. Existing user themes copied as `guezwhoz` keep working under their own name.
-- `README` rewritten: features, full list of themed areas, customization guide, and install instructions.
 
 ### Removed
 
