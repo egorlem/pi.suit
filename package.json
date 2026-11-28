@@ -1,10 +1,13 @@
 {
   "name": "@egorlem/pi.suit",
-  "version": "0.1.1",
-  "description": "A dark theme for Pi with a cool pastel palette and a green axis.",
+  "version": "0.2.0",
+  "description": "Resources for the Pi coding agent in a single install: skills, extensions, and themes.",
   "keywords": [
     "pi-package",
+    "pi-skills",
+    "pi-extension",
     "pi-theme",
+    "skills",
     "theme",
     "dark-theme",
     "guezwhoz"
