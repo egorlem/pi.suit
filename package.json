@@ -30,7 +30,6 @@
   "files": [
     "themes/",
     "README.md",
-    "CHANGELOG.md",
     "LICENSE"
   ],
   "scripts": {
