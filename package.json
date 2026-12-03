@@ -10,6 +10,8 @@
     "skills",
     "theme",
     "dark-theme",
+    "zsh",
+    "zsh-tool",
     "guezwhoz"
   ],
   "homepage": "https://github.com/egorlem/pi.suit#readme",
@@ -24,9 +26,11 @@
   "author": "Egor Lem",
   "type": "commonjs",
   "dependencies": {
-    "@egorlem/zsh-completion": "^1.2.2"
+    "@egorlem/pi.zsh": "^0.4.0",
+    "@egorlem/zsh-completion": "^1.3.0"
   },
   "bundleDependencies": [
+    "@egorlem/pi.zsh",
     "@egorlem/zsh-completion"
   ],
   "files": [
@@ -37,6 +41,9 @@
   "pi": {
     "themes": [
       "./themes/gwz.json"
+    ],
+    "extensions": [
+      "./node_modules/@egorlem/pi.zsh/index.ts"
     ],
     "skills": [
       "./node_modules/@egorlem/zsh-completion/SKILL.md"
